@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Zero to UI/UX Designer in 5 Months — 2026 Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --purple: #5B4ED4;
+    --purple-light: #EEEDFE;
+    --purple-mid: #AFA9EC;
+    --purple-dark: #3C3489;
+    --teal: #1D9E75;
+    --teal-light: #E1F5EE;
+    --coral: #D85A30;
+    --coral-light: #FAECE7;
+    --amber: #BA7517;
+    --amber-light: #FAEEDA;
+    --pink: #D4537E;
+    --pink-light: #FBEAF0;
+    --gray: #888780;
+    --gray-light: #F1EFE8;
+    --text: #1a1a1a;
+    --text-muted: #6b6b6b;
+    --text-faint: #999;
+    --bg: #ffffff;
+    --bg-soft: #f7f7f5;
+    --border: rgba(0,0,0,0.1);
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg-soft);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 15px;
+  }
+
+  .page-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 5rem;
+  }
+
+  /* ── HERO ─────────────────────────────── */
+  .hero {
+    text-align: center;
+    padding: 5rem 2rem 4rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 3rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 800;
+    line-height: 1.05;
+    color: var(--text);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--purple);
+  }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 540px;
+    margin: 0 auto 2rem;
+  }
+
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .badge {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 14px;
+    border-radius: 20px;
+    background: #f0f0ec;
+    color: var(--text-muted);
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+
+  .badge.accent {
+    background: var(--purple-light);
+    color: var(--purple-dark);
+    border-color: var(--purple-mid);
+  }
+
+  /* ── SALARY STRIP ─────────────────────── */
+  .salary-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 3rem;
+  }
+
+  .sal-card {
+    background: var(--bg);
+    border-radius: 14px;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    border: 1px solid var(--border);
+  }
+
+  .sal-label {
+    font-size: 11px;
+    color: var(--text-faint);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .sal-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+
+  .sal-note {
+    font-size: 11px;
+    color: var(--text-faint);
+  }
+
+  /* ── SECTION TITLES ───────────────────── */
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-title::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 24px;
+    background: var(--purple);
+    border-radius: 3px;
+    flex-shrink: 0;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 3rem 0;
+  }
+
+  /* ── TIMELINE ─────────────────────────── */
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 3rem;
+  }
+
+  .month-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .month-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 4px;
+    border-radius: 14px 14px 0 0;
+  }
+
+  .m1::before { background: var(--purple); }
+  .m2::before { background: var(--teal); }
+  .m3::before { background: var(--coral); }
+  .m4::before { background: var(--amber); }
+  .m5::before { background: var(--pink); }
+  .mg::before { background: var(--gray); }
+
+  .month-tag {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 5px;
+  }
+
+  .m1 .month-tag { color: var(--purple); }
+  .m2 .month-tag { color: var(--teal); }
+  .m3 .month-tag { color: var(--coral); }
+  .m4 .month-tag { color: var(--amber); }
+  .m5 .month-tag { color: var(--pink); }
+  .mg .month-tag { color: var(--gray); }
+
+  .month-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    color: var(--text);
+  }
+
+  .task-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .task-list li {
+    font-size: 13px;
+    color: var(--text-muted);
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    line-height: 1.5;
+  }
+
+  .task-list li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+    background: #ccc;
+  }
+
+  .m1 .task-list li::before { background: var(--purple); }
+  .m2 .task-list li::before { background: var(--teal); }
+  .m3 .task-list li::before { background: var(--coral); }
+  .m4 .task-list li::before { background: var(--amber); }
+  .m5 .task-list li::before { background: var(--pink); }
+  .mg .task-list li::before { background: var(--gray); }
+
+  /* ── TOOLS ────────────────────────────── */
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 3rem;
+  }
+
+  .tool-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .tool-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+    margin: 0 auto 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+
+  .tool-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+
+  .tool-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.45;
+  }
+
+  /* ── RESOURCES ────────────────────────── */
+  .res-group { margin-bottom: 1.75rem; }
+
+  .res-group-title {
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .res-links { display: flex; flex-direction: column; gap: 8px; }
+
+  .res-link-row { display: flex; align-items: flex-start; gap: 11px; }
+
+  .res-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .res-info { flex: 1; }
+
+  .res-title-link {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--purple);
+    text-decoration: none;
+  }
+
+  .res-title-link:hover { text-decoration: underline; }
+
+  .res-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.45;
+    margin-top: 1px;
+  }
+
+  /* ── PORTFOLIO ────────────────────────── */
+  .portfolio-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 3rem;
+  }
+
+  .port-step {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.1rem 1.3rem;
+  }
+
+  .port-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #CECBF6;
+    min-width: 36px;
+    line-height: 1;
+    margin-top: 1px;
+  }
+
+  .port-title {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 5px;
+  }
+
+  .port-body {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  .port-body a { color: var(--purple); }
+
+  /* ── JOBS ─────────────────────────────── */
+  .jobs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 1rem;
+  }
+
+  .job-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.1rem 1.2rem;
+  }
+
+  .job-card.featured { border: 2px solid var(--purple-mid); }
+
+  .featured-badge {
+    font-size: 11px;
+    font-weight: 500;
+    background: var(--purple-light);
+    color: var(--purple-dark);
+    padding: 3px 10px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 7px;
+  }
+
+  .job-role {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 5px;
+  }
+
+  .job-desc {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 9px;
+  }
+
+  .job-sal {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--teal);
+    background: var(--teal-light);
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 10px;
+  }
+
+  .where-to-apply {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-top: 12px;
+  }
+
+  .where-to-apply a { color: var(--purple); text-decoration: none; }
+  .where-to-apply a:hover { text-decoration: underline; }
+
+  /* ── TIPS ─────────────────────────────── */
+  .tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 3rem;
+  }
+
+  .tip-card {
+    background: var(--bg-soft);
+    border-radius: 14px;
+    padding: 1.1rem 1.2rem;
+    border-left: 4px solid var(--purple);
+  }
+
+  .tip-head {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 5px;
+  }
+
+  .tip-body {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    line-height: 1.55;
+  }
+
+  /* ── CTA ──────────────────────────────── */
+  .cta-strip {
+    background: var(--purple-light);
+    border-radius: 18px;
+    padding: 2rem 2.5rem;
+    text-align: center;
+    border: 1px solid var(--purple-mid);
+  }
+
+  .cta-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--purple-dark);
+    margin-bottom: 8px;
+  }
+
+  .cta-body {
+    font-size: 13.5px;
+    color: #534AB7;
+    line-height: 1.65;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  /* ── RESPONSIVE ───────────────────────── */
+  @media (max-width: 640px) {
+    .timeline-grid, .jobs-grid, .tips-grid { grid-template-columns: 1fr; }
+    .salary-strip { grid-template-columns: 1fr; }
+    .tools-grid { grid-template-columns: 1fr 1fr; }
+    .hero h1 { font-size: 2.2rem; }
+    .cta-strip { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <p class="hero-eyebrow">Complete Career Roadmap · 2026 Edition</p>
+    <h1>From Zero to<br><em>UI/UX Designer</em><br>in 5 Months</h1>
+    <p class="hero-sub">No design background. No degree required. A practical, step-by-step path built for career switchers, students, and complete beginners — with every resource linked and free to access.</p>
+    <div class="hero-badges">
+      <span class="badge accent">Zero experience needed</span>
+      <span class="badge">5-month structured plan</span>
+      <span class="badge">Free + paid resources</span>
+      <span class="badge">India salary data included</span>
+      <span class="badge">Portfolio strategy</span>
+      <span class="badge">Job hunt guide</span>
+    </div>
+  </div>
+
+  <!-- SALARY STRIP -->
+  <div class="salary-strip">
+    <div class="sal-card">
+      <div class="sal-label">Fresher (0–1 yr)</div>
+      <div class="sal-val">₹3–6 LPA</div>
+      <div class="sal-note">Bangalore · Mumbai · Pune</div>
+    </div>
+    <div class="sal-card">
+      <div class="sal-label">Mid-level (2–4 yr)</div>
+      <div class="sal-val">₹8–15 LPA</div>
+      <div class="sal-note">Product companies pay 30–40% more</div>
+    </div>
+    <div class="sal-card">
+      <div class="sal-label">Senior (5+ yr)</div>
+      <div class="sal-val">₹15–35 LPA</div>
+      <div class="sal-note">Remote / global roles: ₹50 LPA+</div>
+    </div>
+  </div>
+
+  <!-- ROADMAP -->
+  <p class="section-title">The 5-Month Learning Roadmap</p>
+
+  <div class="timeline-grid">
+    <div class="month-card m1">
+      <div class="month-tag">Month 1</div>
+      <div class="month-title">Foundations &amp; Design Mindset</div>
+      <ul class="task-list">
+        <li>Understand what UI vs UX actually means in practice</li>
+        <li>Study design thinking &amp; human psychology basics</li>
+        <li>Read <em>Laws of UX</em> by Jon Yablonski (free online)</li>
+        <li>Watch AJ&amp;Smart, Flux Academy, CharliMarieTV on YouTube</li>
+        <li>Start Google UX Design Certificate on Coursera (audit free)</li>
+        <li>Observe 3 apps daily through a UX lens — note friction points</li>
+        <li>Sign up for DailyUI (day 1 challenge)</li>
+      </ul>
+    </div>
+
+    <div class="month-card m2">
+      <div class="month-tag">Month 2</div>
+      <div class="month-title">Figma + Visual Design Principles</div>
+      <ul class="task-list">
+        <li>Complete Figma for Beginners playlist (Figma's official YouTube)</li>
+        <li>Master frames, auto-layout, components &amp; variants</li>
+        <li>Study colour theory, typography, grids &amp; 8pt spacing system</li>
+        <li>Recreate 2–3 popular app screens pixel-perfectly</li>
+        <li>Complete DailyUI challenges 1–30</li>
+        <li>Learn WCAG accessibility basics — it's a hiring signal</li>
+        <li>Start using Figma Community files to learn patterns</li>
+      </ul>
+    </div>
+
+    <div class="month-card m3">
+      <div class="month-tag">Month 3</div>
+      <div class="month-title">UX Research &amp; User Process</div>
+      <ul class="task-list">
+        <li>Learn user research: interviews, surveys &amp; usability tests</li>
+        <li>Create personas grounded in real data (not stereotypes)</li>
+        <li>Map user journeys and highlight friction points</li>
+        <li>Run 5 informal usability tests using Maze (free plan)</li>
+        <li>Complete Springboard's free 55-hour UX curriculum</li>
+        <li>Practice wireframing: start on paper, then Figma</li>
+        <li>Study 3 case studies from UX Collective weekly</li>
+      </ul>
+    </div>
+
+    <div class="month-card m4">
+      <div class="month-tag">Month 4</div>
+      <div class="month-title">Build Your Portfolio (3 Case Studies)</div>
+      <ul class="task-list">
+        <li>Choose 3 real-world problems to redesign (not invented ones)</li>
+        <li>Write full case studies: problem → research → wireframes → testing → solution</li>
+        <li>Include a government / local app redesign (shows initiative)</li>
+        <li>Add a mobile-first and a SaaS/web product project</li>
+        <li>Build portfolio site on Framer or Webflow (free plans available)</li>
+        <li>Post 2 projects on Dribbble and Behance for visibility</li>
+        <li>Photograph your sketches — process matters as much as output</li>
+      </ul>
+    </div>
+
+    <div class="month-card m5">
+      <div class="month-tag">Month 5</div>
+      <div class="month-title">Job Hunt, Networking &amp; First Role</div>
+      <ul class="task-list">
+        <li>Optimise LinkedIn with portfolio links and case study highlights</li>
+        <li>Apply to 5–10 startups per week on LinkedIn &amp; Wellfound</li>
+        <li>Do 1–2 freelance projects via Contra or Internshala</li>
+        <li>Join 2 active design Discord servers or Slack communities</li>
+        <li>Practice UI/UX interview questions out loud, on camera</li>
+        <li>Get portfolio feedback from r/userexperience</li>
+        <li>Attend virtual Figma Config or Awwwards sessions (free)</li>
+      </ul>
+    </div>
+
+    <div class="month-card mg">
+      <div class="month-tag">Every Month (Ongoing)</div>
+      <div class="month-title">Stay Current &amp; Keep Growing</div>
+      <ul class="task-list">
+        <li>Read 3 articles weekly from NNGroup or UX Collective</li>
+        <li>Follow 10 senior designers on LinkedIn</li>
+        <li>Experiment with 1 new AI design tool per month</li>
+        <li>Write about what you learn — Medium or LinkedIn posts</li>
+        <li>Contribute to 1 open-source project that needs design help</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- TOOLS -->
+  <p class="section-title">Essential Tools to Learn</p>
+  <div class="tools-grid">
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#E6F1FB;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" fill="#185FA5"/><rect x="13" y="3" width="8" height="8" rx="2" fill="#378ADD"/><rect x="3" y="13" width="8" height="8" rx="2" fill="#85B7EB"/><circle cx="17" cy="17" r="4" fill="#B5D4F4"/></svg>
+      </div>
+      <div class="tool-name">Figma</div>
+      <div class="tool-desc">Your primary design tool. Learn this first, on day 1.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#E1F5EE;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" fill="#1D9E75"/></svg>
+      </div>
+      <div class="tool-name">FigJam</div>
+      <div class="tool-desc">Whiteboarding, journey maps &amp; brainstorming.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#FAECE7;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="#D85A30" stroke-width="2.5"/><path d="M12 8v4l3 3" stroke="#D85A30" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="tool-name">Maze</div>
+      <div class="tool-desc">Usability testing &amp; user research, free plan.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#FAEEDA;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="12" rx="2" fill="#EF9F27"/><path d="M8 20h8M12 16v4" stroke="#633806" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="tool-name">Framer</div>
+      <div class="tool-desc">Build interactive portfolio websites for free.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#EEEDFE;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="8" r="4" fill="#7F77DD"/><circle cx="16" cy="16" r="4" fill="#AFA9EC"/></svg>
+      </div>
+      <div class="tool-name">ProtoPie</div>
+      <div class="tool-desc">Advanced micro-interactions &amp; animations.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#FBEAF0;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h13" stroke="#D4537E" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="tool-name">Hotjar</div>
+      <div class="tool-desc">Heatmaps, session recordings &amp; surveys.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#EAF3DE;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" fill="#639922"/><path d="M7 12l3 3 7-7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="tool-name">Optimal Workshop</div>
+      <div class="tool-desc">Card sorting &amp; tree testing for IA work.</div>
+    </div>
+    <div class="tool-card">
+      <div class="tool-icon" style="background:#F1EFE8;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#5F5E5A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="tool-name">Notion / Webflow</div>
+      <div class="tool-desc">Portfolio site, case study documentation.</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- RESOURCES -->
+  <p class="section-title">Free Learning Resources</p>
+
+  <div class="res-group">
+    <div class="res-group-title">Start here — structured courses</div>
+    <div class="res-links">
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #5B4ED4;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.coursera.org/professional-certificates/google-ux-design" target="_blank">Google UX Design Certificate — Coursera</a>
+          <div class="res-desc">200+ hours, the most recognised entry-level credential. Covers research, wireframing, and prototyping in Figma. Fully auditable for free — click "Audit" on each course.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #5B4ED4;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.springboard.com/resources/learning-paths/user-experience-design/" target="_blank">Springboard Free UX Curriculum (55+ hours)</a>
+          <div class="res-desc">17 learning units covering the full UX process. Designed by a UX expert. No login required to start. Best structured free path available.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #5B4ED4;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.mygreatlearning.com/academy/learn-for-free/courses/ui-ux" target="_blank">Great Learning — Free UI/UX Course (1.5 hrs + certificate)</a>
+          <div class="res-desc">Beginner-friendly intro with a free certificate. Great for a quick warm-up before committing to a longer course.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #5B4ED4;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.uxdesigninstitute.com/courses/ux-design/" target="_blank">UX Design Institute — Free 7-Day Course</a>
+          <div class="res-desc">One video lesson per day, delivered to your inbox for a week. Perfect first step to confirm if UX is right for you.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #5B4ED4;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.interaction-design.org/courses" target="_blank">Interaction Design Foundation — Courses</a>
+          <div class="res-desc">World's largest UX design library. Paid membership (~$16/month) but with a 3-month free trial. Worth every rupee for serious learners.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="res-group">
+    <div class="res-group-title">Figma — the tool you will use every single day</div>
+    <div class="res-links">
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #1D9E75;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.youtube.com/@Figma/playlists" target="_blank">Figma Official YouTube Channel</a>
+          <div class="res-desc">Start with the "Figma for Beginners" 4-part series. Then watch Auto-Layout and Components playlists. Free, official, and always up-to-date.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #1D9E75;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.classcentral.com/subject/figma" target="_blank">Class Central — 400+ Free Figma Courses</a>
+          <div class="res-desc">Aggregates every free Figma tutorial across the web. Filter by level and topic. Use this for specific skill gaps.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #1D9E75;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.figma.com/community" target="_blank">Figma Community</a>
+          <div class="res-desc">Thousands of free design files, templates, UI kits, and icon sets. Learn by reverse-engineering how other designers built things.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="res-group">
+    <div class="res-group-title">YouTube channels every beginner must subscribe to</div>
+    <div class="res-links">
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D85A30;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.youtube.com/@AJSmart" target="_blank">AJ&amp;Smart</a>
+          <div class="res-desc">Design sprints, UX career advice, practical Figma. One of the most watchable and genuinely useful channels for beginners.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D85A30;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.youtube.com/@FluxAcademy" target="_blank">Flux Academy</a>
+          <div class="res-desc">Design thinking, freelancing, and career transition stories. Excellent for motivation, direction, and mindset — not just tools.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D85A30;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.youtube.com/@CharliMarieTV" target="_blank">CharliMarieTV</a>
+          <div class="res-desc">UI tips, portfolio reviews, and design critiques. Perfect for beginners learning what good visual design looks like in practice.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D85A30;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.youtube.com/@DesignCourse" target="_blank">DesignCourse (Gary Simon)</a>
+          <div class="res-desc">UI design tutorials, layout principles, and real-world projects. Very beginner-friendly with a strong focus on visual fundamentals.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="res-group">
+    <div class="res-group-title">Essential reading — bookmark these right now</div>
+    <div class="res-links">
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #BA7517;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://lawsofux.com" target="_blank">Laws of UX — lawsofux.com (free)</a>
+          <div class="res-desc">Psychology principles every designer must know: Fitts's Law, Hick's Law, Miller's Law, Doherty Threshold — each explained with real product examples.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #BA7517;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.nngroup.com/articles/" target="_blank">Nielsen Norman Group Articles (free)</a>
+          <div class="res-desc">The single most credible source in UX. Read 1 article per day. No other reading habit will build your vocabulary, credibility, and taste faster.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #BA7517;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://uxdesign.cc" target="_blank">UX Collective on Medium</a>
+          <div class="res-desc">Real designer stories, case study breakdowns, process articles. Read this every morning. Practical, accessible, and current.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #BA7517;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.smashingmagazine.com/category/ux-design/" target="_blank">Smashing Magazine — UX Design</a>
+          <div class="res-desc">Deep-dive technical articles on accessibility, design systems, and interaction design. Read when you're ready to go beyond the basics.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="res-group">
+    <div class="res-group-title">Practice, challenges &amp; community</div>
+    <div class="res-links">
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D4537E;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.dailyui.co" target="_blank">DailyUI — 100 Design Challenges</a>
+          <div class="res-desc">Free daily design prompts sent to your email. Complete these every day in Figma. By challenge 30, you will genuinely be a different designer.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D4537E;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://www.reddit.com/r/userexperience/" target="_blank">r/userexperience on Reddit</a>
+          <div class="res-desc">Post your work for real, unfiltered critique. Ask career questions. Search for previous feedback on your specific problems first.</div>
+        </div>
+      </div>
+      <div class="res-link-row">
+        <div class="res-dot" style="background: #D4537E;"></div>
+        <div class="res-info">
+          <a class="res-title-link" href="https://hackdesign.org" target="_blank">Hack Design — Free Email Course</a>
+          <div class="res-desc">Weekly lessons curated by industry designers. Theory, tools, and techniques delivered to your inbox. Great supplemental reading.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- PORTFOLIO -->
+  <p class="section-title">How to Build a Portfolio That Actually Gets You Hired</p>
+  <div class="portfolio-steps">
+    <div class="port-step">
+      <div class="port-num">01</div>
+      <div>
+        <div class="port-title">Choose real problems — not made-up prompts</div>
+        <div class="port-body">Pick genuinely frustrating apps — a government portal, a local bus booking app, a banking interface. Real problems you have personally faced make the most compelling case studies. Recruiters are tired of to-do app redesigns.</div>
+      </div>
+    </div>
+    <div class="port-step">
+      <div class="port-num">02</div>
+      <div>
+        <div class="port-title">Document your entire messy process</div>
+        <div class="port-body">Show your rough sketches, interview notes, failed wireframes, and mid-iteration screens. The process is the portfolio. A polished final screen with no context tells a recruiter almost nothing about how you work.</div>
+      </div>
+    </div>
+    <div class="port-step">
+      <div class="port-num">03</div>
+      <div>
+        <div class="port-title">3 deep case studies beats 10 shallow ones</div>
+        <div class="port-body">Each case study: problem statement → research method → insights → wireframes → iterations → usability testing → final design → outcome. Include any measurable impact ("reduced task completion time by 35%"). Quality over quantity, always.</div>
+      </div>
+    </div>
+    <div class="port-step">
+      <div class="port-num">04</div>
+      <div>
+        <div class="port-title">Where to host it — live URL is mandatory</div>
+        <div class="port-body">Build on <a href="https://framer.com" target="_blank">Framer</a> or <a href="https://webflow.com" target="_blank">Webflow</a> (both have free plans). Use <a href="https://notion.so" target="_blank">Notion</a> as a quick starter. Never send a PDF portfolio as your first impression. Post your best work on <a href="https://dribbble.com" target="_blank">Dribbble</a> and <a href="https://behance.net" target="_blank">Behance</a> for search visibility.</div>
+      </div>
+    </div>
+    <div class="port-step">
+      <div class="port-num">05</div>
+      <div>
+        <div class="port-title">What 3 projects to include as a beginner</div>
+        <div class="port-body">Project 1: Redesign a flawed Indian government or public service app. Project 2: A mobile-first consumer app (fintech, health, food). Project 3: A SaaS web product or B2B dashboard. This variety shows range and business awareness.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- JOBS -->
+  <p class="section-title">Job Roles to Apply For</p>
+  <div class="jobs-grid">
+    <div class="job-card">
+      <div class="job-role">UI Designer</div>
+      <div class="job-desc">Visual design, design systems, and component libraries. More execution-heavy, less research. Great entry point.</div>
+      <span class="job-sal">₹3–8 LPA (fresher)</span>
+    </div>
+    <div class="job-card">
+      <div class="job-role">UX Designer</div>
+      <div class="job-desc">User research, flows, wireframing, testing, information architecture. Focuses on how the product works.</div>
+      <span class="job-sal">₹4–9 LPA (fresher)</span>
+    </div>
+    <div class="job-card featured">
+      <div class="featured-badge">Sweet spot role</div>
+      <div class="job-role">Product Designer</div>
+      <div class="job-desc">Combines UI + UX + business thinking. The most in-demand and highest-paid entry role at product companies.</div>
+      <span class="job-sal">₹5–12 LPA (fresher)</span>
+    </div>
+    <div class="job-card">
+      <div class="job-role">UX Researcher</div>
+      <div class="job-desc">User interviews, usability studies, synthesising insights into design decisions. A rare and growing specialty.</div>
+      <span class="job-sal">₹4–10 LPA (fresher)</span>
+    </div>
+  </div>
+
+  <div class="where-to-apply">
+    <strong>Where to apply:</strong>
+    <a href="https://linkedin.com/jobs" target="_blank">LinkedIn Jobs</a> ·
+    <a href="https://wellfound.com" target="_blank">Wellfound (AngelList)</a> ·
+    <a href="https://contra.com" target="_blank">Contra</a> ·
+    <a href="https://internshala.com" target="_blank">Internshala</a> ·
+    <a href="https://instahyre.com" target="_blank">Instahyre</a> ·
+    <a href="https://www.workatastartup.com" target="_blank">Work at a Startup</a> ·
+    <a href="https://weworkremotely.com" target="_blank">WeWorkRemotely</a>
+    <br><strong>Pro tip:</strong> Apply to AI startups, health tech, fintech, and edtech — these have the fastest hiring cycles in India in 2026.
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- TIPS -->
+  <p class="section-title">Insider Tips No One Tells You</p>
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-head">Don't touch Figma in Month 1</div>
+      <div class="tip-body">Build mental models of human behaviour first. Tools change every year. Psychology doesn't. The designers who last are the ones who understand people, not just software.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">Learn basic HTML &amp; CSS</div>
+      <div class="tip-body">Not to build products — to speak the same language as developers. You'll be taken far more seriously and your designs will actually get built as intended.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">Research doubles your hire rate</div>
+      <div class="tip-body">Designers who can do research + design are significantly more employable than pure visual designers. Invest 30% of your time here — most beginners skip it entirely.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">LinkedIn beats Dribbble for jobs in India</div>
+      <div class="tip-body">Indian recruiters primarily hire through LinkedIn. Post your case study process there — not just final screens. Depth beats aesthetics when it comes to getting calls.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">Your first freelance gig matters</div>
+      <div class="tip-body">Even a ₹5,000 landing page redesign for a local business gives you real client context. This is worth more than 5 DailyUI shots in an interview conversation.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">AI is your accelerator, not your replacement</div>
+      <div class="tip-body">Use Figma AI, Uizard, and Midjourney to speed up exploration. Companies still hire humans for validation, empathy, and ethical design decisions. AI cannot replace these.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">Join communities early</div>
+      <div class="tip-body">Design Discord servers, LinkedIn design groups, and IDF community open opportunities that job applications don't. 40% of first roles in design come through referrals.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-head">Write about your learning</div>
+      <div class="tip-body">Post on Medium or LinkedIn about what you're building and learning. Writing forces clarity of thought and signals the kind of reflective designer every company wants to hire.</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-strip">
+    <div class="cta-title">You don't need a design degree. You need a plan and the discipline to follow it.</div>
+    <div class="cta-body">The best UI/UX designers in 2026 came from psychology, engineering, literature, teaching, finance — everything in between. Your diverse background is an advantage. It gives you perspectives trained designers simply don't have. Start Month 1 today. The field rewards people who start.</div>
+  </div>
+
+</div><!-- end page-wrap -->
+
+</body>
+</html>
